@@ -1,0 +1,248 @@
+.Net Skill set
+
+1. Expereince in ASP.Net Framework Apps 
+2. .NET Core , C#, Web APIs 
+3. SQL Databases - SPs, Table creation, Complex queries 
+4. .NET Core Identify and Entity framework 
+5 Must have expertise in Micro Services / SOA architecture 
+6. DevOps Git / Azure DevOps/Jenkins 
+7. Transformation tools and services , for ex: .NET upgrade Assistant, Try Convert etc.. 
+8. Experience in Hosting .Net application on Cloud : - Dockers/ Containers , App Services, Container Registry, AKS 
+9. Exposure to Azure Web Apps, Azure Storage, Azure VMs, Azure Function Apps, Logic Apps,
+
+
+General Skills •
+
+Solution and Design .NetCore and .Net MVC applications • Ensure end to end technical delivery Requirements, Solutions, Estimates, Technical Reviews, Deployments, NFRs and compliance adherence, documentation HLD & LLDs. • Source code configurations branching, merging and handling code conflicts • Exposure to DevOps CI-CD using Azure DevOps/Bitbucket/Jenkins etc. • Exposure \ Knowledge of .Net Application transformation from monolithic to distributed architecture
+
+
+.NET Framework
+.NET Framework is pre-installed with Windows. For Linux and Mac OS X you can download .NET Framework from the Mono Project.
+
+Mono Project
+https://www.mono-project.com/
+Mono is a software platform designed to allow developers to easily create cross platform applications.Sponsored by Microsoft, Mono is an open source implementation of Microsoft's .NET Framework as part of the .NET Foundation
+Cross platform, open source .NET framework
+
+
+----
+
+Install MS SQL server
+Install SSMS - SQL Server Management Server
+password : MahiSu@Feb23456789
+
+
+---
+
+https://dev.azure.com/sureshvariganji
+github credentials
+
+
+---
+
+1. Create a .Net project 
+dotnet new sln -o HelloworldApp
+cd HelloworldApp
+dotnet new mvc -n HelloworldApp.Web
+dotnet sln HelloworldApp.sln add HelloworldApp.Web\HelloworldApp.Web.csproj
+//using restore - execute - get any third party NuGet packages - all libs will be brought to local m/c
+dotnet restore
+// dotnet automatically does restore as we already did restore , so we are skipping restore
+dotnet build --no-restore --configuration release
+//publish files
+dotnet publish --no-restore --configuration release
+
+// To run application go to path and execute as below
+C:\Suresh\cs11dotnet7\ToAzure\HelloworldApp>cd C:\Suresh\cs11dotnet7\ToAzure\HelloworldApp\HelloworldApp.Web\bin\Release\net7.0
+C:\Suresh\cs11dotnet7\ToAzure\HelloworldApp\HelloworldApp.Web\bin\Release\net7.0>dotnet HelloworldApp.Web.dll
+
+// from the output get the link http://localhost:5000 and open in browser
+you will see all imagees are not loaded in browser
+
+// run it from project folder where my CSS files are available to render properly in browser
+C:\Suresh\cs11dotnet7\ToAzure\HelloworldApp\HelloworldApp.Web>dotnet C:\Suresh\cs11dotnet7\ToAzure\HelloworldApp\HelloworldApp.Web\bin\Release\net7.0\HelloworldApp.Web.dll
+
+-------------
+initialize git commands from parent folder where .sln file is there
+cd C:\Suresh\cs11dotnet7\ToAzure\HelloworldApp
+> git init
+
+// stage contents
+> git add .
+
+// commit content
+>git commit -m "Initial Comminit"
+
+// Copy below command from https://dev.azure.com/sureshvariganji/_git/HelloWorldWebApp  -> Reopos - > Push an existing repository from command line -> HTTP
+
+git remote add origin https://sureshvariganji@dev.azure.com/sureshvariganji/HelloWorldWebApp/_git/HelloWorldWebApp
+git push -u origin --all
+
+
+
+-------
+
+solid patterns
+design patterns
+
+factory
+observer 
+
+gang of four
+
+
+windb
+pdb
+
+!analyze -v 
+perfmon tool
+how memory leak 
+
+---
+https://github.com/svariganji?tab=packages
+Get started with GitHub Packages
+Safely publish packages, store your packages alongside your code, and share your packages privately with your team.
+
+1.NuGet
+A free and open source package manager used for the Microsoft development platforms including .NET.
+
+2. Apache Maven
+A default package manager used for the Java programming language and the Java runtime environment.
+
+3.npm
+A package manager for JavaScript, included with Node.js. npm makes it easy for developers to share and reuse code.
+
+4. Containers
+A single place for your team to manage Docker images and decide who can see and access your images.
+
+5. Docker
+A software platform used for building applications based on containers — small and lightweight execution environments
+
+6. RubyGems
+A standard format for distributing Ruby programs and libraries used for the Ruby programming language.
+
+
+API Gateway : - It is a single point of contact to handle muliple micro services
+It supports Load balancing,Discovery, Authorization and Access Control, Caching,Monitroing ,Monitization and Rate Limiting.
+
+E.X: Popular API Gateways are "apigee", "mulesoft"
+
+--
+Web Application Architecture
+https://medium.com/geekculture/web-application-architecture-800d3ecd8019
+
+----
+
+Automation: Ansible, GitHub, Python, Java, Shell, PowerShell
+Observability: Grafana, Elastic Search, Kibana, Kafka, Apache Airflow, AppDynamics,
+		 Splunk, Jaeger, Zipkin
+Work Management: Jira, Confluence
+OS and Platform: Windows, Linux, Kubernetes, PCF
+
+-----
+
+Basic Qualifications
+
+7+ years of working directly with engineering teams experience
+5+ years of technical product or program management experience
+3+ years of software development experience
+5+ years of technical program management working directly with software engineering teams experience
+Experience managing programs across cross functional teams, building processes and coordinating release schedules
+Experience owning/driving roadmap strategy and definition
+
+Preferred Qualifications
+
+5+ years of project management disciplines including scope, schedule, budget, quality, along with risk and critical path management experience
+Experience managing projects across cross functional teams, building sustainable processes and coordinating release schedules
+Experience defining KPI's/SLA's used to drive multi-million dollar businesses and reporting to senior leadership
+
+
+-------
+
+
+Relational DBs
+Open Source - MySQL, PostgreSQL
+Commercial  - Oracle, Microsoft SQL server
+Cloud Native - Redis, Cloud Spanner, MS SQL Azure
+
+NOSQL DBs
+redis,MongoDB,neo4j,snowflake,FileStore
+
+---------------
+
+Basics of Low Level Design
+Introduction to Object-Oriented Programming
+Class & Objects, Encapsulation, Inheritance, Abstraction, Polymorphism
+Operator overloading, Association, Aggregation, and Composition
+Class diagram as a Visual Tool
+Procedural vs OO Programming
+
+-----
+
+Understanding various Design Patterns
+Strategy Pattern
+Observer Pattern
+Factory Pattern
+Abstract Factory Pattern
+Singleton Pattern
+Command Pattern
+Proxy Pattern
+Bridge Pattern
+Template method Pattern
+Composite Pattern
+Iterator Pattern
+
+-----
+What are SOLID principles?
+Single Responsibility & Open/Closed Principle
+Liskov Substitution & Interface Segregation Principle
+Dependency Inversion
+
+https://practice.geeksforgeeks.org/courses/mastering-system-design-low-level-to-high-level-solutions
+
+Design Problems
+Design a Rate Limiter
+Designing Object Store
+Designing twitter
+Design a tiny URL generator
+More Design Problems will be covered in the Live Session
+
+---
+
+Lambda expressions in C# are used like anonymous functions, with the difference that in Lambda expressions you don’t need to specify the type of the value that you input thus making it more flexible to use. 
+The ‘=>’ is the lambda operator which is used in all lambda expressions. The Lambda expression is divided into two parts, the left side is the input and the right is the expression.
+
+-----
+
+https://www.linkedin.com/in/hansudhakar/
+https://www.linkedin.com/in/kiranjallepalli/
+https://www.linkedin.com/in/antariksh-karmakar-devops/
+
+// add below to sps
+Delivery Manager - > program management
+.net core
+cloud technologies
+java/j2ee
+
+----
+
+
+Interface class
+Abastract class
+Sealed class
+Static class
+Patial class
+\
+
+StringBuffer
+Serializer
+Xml Serializer
+
+// read inner join out join from video at below video at time 6:13:10
+https://hclcontent.percipio.com/linked-contents/36e39ffb-f41c-47b7-b2fe-f50c64a0beef
+
+
+APPS/APPS/2023/2148153	Sanjjoy K R  [51899632 ]	Java		Wells Fargo Bank	Wells Fargo - APPS	Y200148	E3	E3.2	Senior Project Manager	7-12 Years	Project Manager - HCL Owned 1	To manage and ensure that the project schedules are adhered to as per the client specifications and deliveries are as per the time and quality standards.	INDIA	SS India	Hyderabad	1	1	SANDHYALAKSHMI VISHNUVAJHALA  [51361232]	PRAKASH KRISHNAMOORTHY  [51328290]	1	BFSI	Rajesh Sreenivas	
+
+-----
+ASP.Net is a free web framework for building great web sites and web applications using HTM CSS and JavaSCript

@@ -1,0 +1,375 @@
+.Net Fullstack
+
+========
+What is .NET ?
+.NET is a open source developemnt platform for building different types of apps
+
+What is developemnt platform ?
+both languages and libraries and .Net is one
+
+Langauges: C#,VB,F# etc.,
+Platforms:
+- .NET Core  - ( runs anywhere ) Windows, Linux and MacOS
+- .NET Framework - you can write websites,services and apps on windows, popluar for many 
+- Xamarin/Mono - a .NET for mobile ( for iOS ,Android )
+- .Net Standard - the shared set of libraries for the above , which will run anywhere
+
+
+What can i build with .NET ?
+Web,Mobile,Desktop,Microservices,Gaming,Machine Learning,Cloud,IoT apps etc.,
+
+Nuget Package
+It is a package manager for .Net , collection of libraries and grabs and includes in project
+https://www.nuget.org/
+Create .NET apps faster with NuGet
+
+
+Docs
+https://learn.microsoft.com/en-us/dotnet/
+
+https://dotnet.microsoft.com/en-us/learn/dotnet/hello-world-tutorial/intro
+
+=========
+
+C#
+Rashberry PI, XBox, Console App, Game, 
+
+
+https://learn.microsoft.com/en-us/dotnet/
+
+======
+
+
+
+
+2:12 PM 6/20/2023
+1. https://www.youtube.com/watch?v=0u9k-kOR3KE
+
+.Net - no definiton from Microsoft. This is software or product used for developing various kinds of Apps
+you can develop using 
+
+- Diff types of Apps - Desk top, Web, Mobile Apps
+
+Older prg luike , C,C++ - we can not use same lang for 
+
+Dektop - C,C++
+Web - PHP, CGI,ASp, VSSCript, JvaScript
+Mobile - not in older days- after 2K - Java , .Net, Python
+
+if you are a prog , learning all langs is diff to build diff types
+
+all these with .Net we can develop we can develop all above 3 types of appa
+
+How to develop ?
+
+Microsoft provides below.
+.NEt -> 30+  languages it will suport
+why need for diff lang ? diff people are coming from diff back
+all these people wnat to work under diff , it gives support muliptle 
+
+- if you are C,C++ - MS provides C# ( C# is an extention to C++ )
+What ever we learn 
+- if you are from VB background you use VB>Net
+- if you are from VC++ background usse VC++.Net
+- F#.Net
+- J# .Net 
+
+progarm can choose a lang according to his choice and known 
+.Net is offering muliple languages
+
+java is one prog languae.
+.Net - choose a language according to your lanuge
+
+Even  though 30 lang, most powerful is Cshap , then Vb.Net
+70% of apps are buld using Java and C#
+
+C - > C++ -> C# 
+
+C++ is best used for Desktop App
+C# is best used for all kinds of Apps ( Dektop, Mobile App, Web App )
+we have same advantage for Java but Java is provided by other company
+
+whover is interested with Microsoft prods will go for C#
+whoever 			Oracle\Sun 	Java
+8 to 10 programmrs use this lang
+
+
+C# - Object Oriented ( Security m, Reusability )
+- Platform Independence ( cross operating system ) - can run on muliple platforms ( WIndow, iOS, Android )
+- Languuage Independent ( Cross language usability ) - prog can use any lang develop. if two projs deve using .Net and VB.Net we can take code from them use it
+
+
+2. 2:12 PM 6/20/2023
+https://www.youtube.com/watch?v=oAG2EvF-g7o&list=PL9ooVrP1hQOGwV9LIF_QJQz9Knp-JHx4p&index=4
+
+.NEt frame work
+
+It is a framework from MS used to devel,debug,execute apps targeted to .Net technologies
+
+.Net framework contains
+RunTime  => CLR ( Common language runtime )
+Libraries => Assembiles ( .lib )
+prog lang compilers
+
+.dll are precompiled classes
+
+why do we need application in deveopment in .Net ?
+.Net has unique features which are not available in other lang
+a. Multiple lan support - Any language is allowed to develop application in .Net 
+C,C++, Java, etc
+More than 50 successful langs are allowed to develop .Net apps
+E.x: Vb.Net, VC++.Net J#.Net etc.,
+
+more plugins - php.Net, cobol.Net, Pascal.Net, Fortran.Net
+
+b. Language Interoparable
+You can have multiple projects in different languauge can communicate with each other
+one in C#.Net and other in Vb.Net
+Note : without integration
+
+
+c. 1000s of build in libraries
+we can consume these libraries
+BCF ( Base Class Libraries )
+FCL ( Frame class libraries )
+
+C:\windows\Assembly path check it
+
+d. Powerful Framework
+most of the companies are using .Net to develop Apps
+after installing .Net you can install plug in and work
+
+e. Powerful, Intellegent Application Software ( Visual Studio )
+
+.Net framework used to developer
+- console App,Windows App,Web App,windows services,Web services,Assemblies,Websites etc.,
+
+-------------
+
+e.x Funds Transfer App
+	instant transfer = > Native app, windows 			application development
+
+	instruction based => Console App
+		transer funds from cust01 to cust02 
+
+	 Around te clock,round the clock
+		Web Application, Web Site
+
+	Through my Mobile  = > Mobile phonse, Table PC
+	Visal Studio 2012 Expression editions for windows
+Vb.Net,VC#.Net = > XAML code
+
+	Social n/w sites,tv channels and  other technologies
+
+	Web Service
+	
+	Other mobile operating systems like Android,iOS 	MONO ( community ) - Xamarin ( open soure ) 
+	it can open in Visual Studi, need to isntall Xamarin and use it
+
+
+
+==========
+Is .Net is a platform Independent ?
+Microsoft developed .Net to run on windows OS
+
+MONO community - MONO CLR
+As per mono it is platform independent 
+Mono is not from Microsoft 
+
+-------
+
+Diff .Net and others
+
+1. .Net understands more than 40 successful langs like C#.Net, VB.Net, VC++.Net, J#.Net etc., available in s/w industry
+- other framework depend on one lang
+
+2. .Net program runds at a native speed
+- others Jaava is interpreted which makes java slower
+
+3. .Net langs are richer than java,they include type safety functions
+- Java does not support type safe function in pointers
+
+--------
+
+.Net released  in 2K  - 2002 => version 1.0 - many issues
+2003			version 1.1 ( reliable )
+
+ver 2.0, ver 3.0 ver 3.5
+
+after ver 4.0 they came with new architecture
+Vistual Studio 2010 - ver 4.0
+VS 2012 - ver 4.5
+VS 2013 - ver 4.5.1
+
+----
+
+.Net Evolution
+C/Win32 API , C++/MFC, VB6.0, Java/JEE, COM/DNA, .Net
+
+In 1980 when Java was introduced entire world moved to Java then .Net was introducedd
+
+----
+
+.Net support many langs - OOPs
+Applications are develiped using OOP
+Advantage:-
+An application 
+
+Dis-
+
+----
+Applciation developed using COM ( Component Object Model )
+
+Adv-
+COM provide integration of object with plum
+
+--
+Application developed using .NET frameork
+
+-----
+.Net Architecture
+every prog lang has its own compiler
+VB.Net	= > if you work with VB.Net it has vbc compiler  it will generate IL
+
+VC#.Net = > csc compiler = > IL = > JIT => Native Code 
+VC#.Net = > compiler = > IL
+
+Who will take care of all these steps ?
+RT => CLR ( Comon Language RunTime )
+
+What is IL ?
+IL - Intermediate Language
+It is a standard input code for .Net framework to process
+
+How IL gets generated ?
+when the appl;
+
+
+JIT ( Just In Time Compiler )
+This compiler will covert IL code to Native code
+
+
+Note : Eery program will be compile two times
+1. Prog lang to IL
+2. IL to Native code
+
+
+---
+
+Before .Net we have COM component
+
+In .NET , we have repositories, we have in assembly folder
+
+==========
+
+.Net can communicate with any type of database
+Ino order to work with .Net there are many langs
+DataTypes => CTS ( Common Type Systems )
+It is a hierachy with all the data ttypes supported in .Nt 
+
+Note : Whetehre you use vn.bet or C3.Net the data types will come from CTS 
+
+System.Object = > contains all structures for data types
+
+There is a big problem while communicating with data types
+
+In C integer is 2 byte
+In Java integer is 4 bytes
+
+In C char is 1 byte
+In Java char is 2 bytes
+
+
+.Net is very comfirtable to communicate with any db , data sources 
+d like oracle, sql server , myswl
+files = > xml, excel etc.,
+
+to connect with database
+ADO.NET  = > ADO.NEt, Linq, EFW, nHibernate, etc.,
+
+3 specifications above .Net framework to develop
+
+1. mobile specification  - app for tab and mobile
+2. windows forms specification - windows specification
+3. Web specification - ASP. Net
+
+
+
+Visual studio 2012 Express Edition free download
+
+Visual studio 2012 Express Edition for windows ( Mobile specification ) - 	 Windows Apps developed
+
+Visual studio 2012 Express Edition for Desktop ( Windows specification ) - 	
+	Console App, windows App, Class Libraries,Windows Services
+
+Visual studio 2012 Express Edition for Web ( ASP.NET ) - 	WebSite, 
+	Web Application
+		ASP.NET, MVC.Net
+	Class Libraries
+	Web Services
+
+
+====
+
+MS.NET framework components below,
+1. CLR - It is Runtine for  .NET applications
+	 Similar to JVM in Java
+2. Assemblies ( Class Libraries) 
+	BCL - collection of libs
+	FCL - UI screens etc
+3. Programming langs
+
+
+======
+
+CLR Execution model
+
+Source Code ( C#,VB,C++ etc ) -> Compiler ( lang specific ) - > Managed Code ( Assembly IL Code ) -> CLR ( Common Language Runtime - JIT Compiler ) -> Native Code - > Operating System
+
+
+=====
+
+
+Managed Code and Unmanged Code 
+Managed - 
+1. .Net supports > 40 langs
+2. The code generated using any one those langs like C#.Net, VB.Net,VC++.Net etc., can communicate together
+3. These code are called as managed code
+4. Managed code is generated by CLR
+5. Managed code is interoperable
+
+UnManaged - 
+1. The code generated out side of .Net langs like C,C++,Pascal etc.,
+2. It compiles straight to machine code and directly executed by Operating system
+3.unmanaged code can not be communicated 
+4. it is not an interoparable
+
+=====================================
+
+4:44 PM 6/29/2023
+
+C# programming
+
+out ref
+
+- If you don't want other classes to inherit from a class, use the sealed keyword:
+
+sealed class Vehicle 
+{
+  ...
+}
+
+class Car : Vehicle 
+{
+  ...
+}
+
+The error message will be something like this:
+
+'Car': cannot derive from sealed type 'Vehicle'
+
+
+----------
+
+
+

@@ -1,0 +1,9 @@
+Design Patterns
+
+1. Non-functional System Characteristics
+
+Availability
+Reliability
+Scalability
+Maintainability
+Fault Tolerance

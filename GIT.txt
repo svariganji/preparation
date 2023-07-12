@@ -1,0 +1,63 @@
+GIT
+
+GIT - version control system. 
+project history who made changs. maintain version, multiple people can work 
+track project history, 
+
+centralized and distributed
+
+Centralized - if central server is down everything is down
+Microsoft subversion,Team foundation server are popular
+
+Distributed - Code is distributed across network , if one server fails, we can sync from other nodes
+
+git is popular version control system.
+Why git ?
+Fee
+Open Source
+Super Fast
+Scalable
+
+---
+
+using GIT
+- command line - fast and easy and fast 
+- Code Editors and IDE
+e.x: GitLens - exten
+- GUI client - GitKraken - famous - all platorms
+Sourcetress - free - only windows
+
+
+Why command line ?
+GUI tools have limitations
+GUTI tools ae not always available
+
+-Installing GIT
+git --version
+
+GITBASH - customized command line tool for GIT instead of windows cmd line
+
+Settings-
+-Name, Email,Default Editor,Line Ending
+
+System- All Users
+Global - All repositories of the current user
+Local - the current repository
+
+Configure git
+C:\Users\svariganji>git config --global user.name "Suresh Variganji"
+
+git config --global user.email "suresh.variganji@gmail.com"
+
+git config --global core.editor "notepad --wait"
+
+git config --global -e
+
+open file to see configs
+C:\Users\svariganji>notepad .gitconfig
+
+// creates a new file "COMMIT_EDITMSG" with list of files to be commited
+git commit 
+
+// below file is at C:\Suresh\notes\.git
+COMMIT_EDITMSG

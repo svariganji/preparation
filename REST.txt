@@ -1,0 +1,269 @@
+REST 
+RESTful Web Services
+what is REST ?
+REST stands for REpresentational State Transfer. REST is web standards based architecture and uses HTTP Protocol
+it is an acrchitecturel standard for loosely coupled over internal
+
+REST is completely stateless
+understand
+
+Web Client sends request to Web S
+
+resources ?
+resource - prodcuts/1
+response - {id:1,name:milk,cost:30} 
+web server returns the representaion to web client
+
+representation
+
+state
+
+transafer - transfer of the state of the representation to the client
+
+JSON or XML is widely used representational protocol
+JSON is widely used as it is light weight
+it works on HTTP protocl
+
+SOAP is completely full of actions
+ex: getproduct/1
+
+where as REST is a noun
+ex: products/1
+
+how server knows whether to get,put,delete ?
+by using HTTP words like GET,PUT,DELETE
+
+first need is seperate client and server
+client can have Angular,React
+Server NodeJs,PHP or .Net,Java
+
+client or server no need to worry 
+
+REST is independent of platform or language
+
+Flexibility - Data is not tied to resources or methods
+
+Scale - server does not store any client side data
+
+REST is not contraisnted to send only one data type
+XLM,JSON or YAML 
+
+Easy to use
+Do
+
+HATEOS - Hypermedia As the application as Engine sate
+
+the client can better understand how to process requests
+
+-- building blocks
+What is Web ? interconnected networks
+What is API ? application progarmming interfaces
+clients with differ platforms can communicate with each oterh
+what is web server ? why we need it ?
+to handle requestes and resources
+e.x: IIS
+It is software which interprets clients requests 
+and prepares a response
+
+commonly used web server is .Net world is IIS
+
+Why we need Web API ?
+we have distributed nature of applicattion , we need our API and google maps api to know location and amazon api to order prodcut , we use alll these seamless apis to deliver products
+---
+web services
+restful services - services there are build using restful architectural style
+
+SOAP services
+web api - the technology that is offered my microsoft  to build restful api
+
+SOAP - simple object acecss protocol
+it can be build using microsoft technology called WCF - windows communication framework
+it returns XML
+web services are nothing but SOAP services, they can be interchageble
+
+whenever they mean, Web API they are RESTful API and whenever they say, web services they are SOA services
+
+
+SOAP vs REST , which one is preferred, why ?
+its not the right question to ask as they cater to different set of needs
+SOAP is not light weight , SOAP is a protocol
+REST is light weight, REST is an architectural stype
+
+MVC is architectural pattern 
+but REST is not architecural pattern or design 
+
+it is simpply a porgram or style to return data from db
+it uses standards http like get,put,post,delete
+you will not have api/getprodcuts/1
+bu api/products/1 - get/post/delete
+for 
+to get dat ause get method
+to delete use delete
+modify use put
+
+client/server
+stateless
+cache
+unifrom interface
+layered system
+code on demand
+
+REST should have client server architecture
+sth which requests is client and sth which holds the resources is server
+
+principal of seperatio, 
+coupletely decoupled. client/server can move from one  version to other without distrubing
+
+servers do not need to worry about UI
+
+stateless ness- server will not store any session data about client
+client is freee to store session data in its own context
+
+client stores session info and pack it and send it to server to maintain state
+
+it requires huge amount of bandwidth to send data for every request
+
+Cache - server tells client whether data is cacheble or not. 
+
+uniform interface- each client web,mobile needs uniform way to interact with server
+
+
+Layered sytem
+Architecture consists of muliple layers
+MVC framework
+
+model deal with data , db
+controlloer deals with incoming requests
+View - deals with representation view
+
+Disadvantage - latency - it has to traverse multiple layers to deliver output
+
+
+
+Serialization - converting objects to a string
+string - a sequence of character
+XML and Json
+
+why to serialize from object to string ?
+
+In .Net we work with oject ( customer, employer)
+we are sending data on real h/w/ which knows only 0s and 1's . we need to convert in such way that h/w understands.
+
+Deserialization
+conversion of Json string o Objects.
+you can Deserialize from any encoding format
+In javascript, we dont work with strings but work with observes so we need to convert 
+
+Level 0 API - it has only one api and one http method and all will use the same
+
+e.x POST https://localhost:8000/prodcts/1
+
+Level 1 - multiple apis
+breaks down complexity
+ex:
+GET https://localhost:8000/prodcts
+GET https://localhost:8000/prodcts/1
+
+Level 2
+multiple urls represents diff 
+GET http://localhost:8000/customer
+PUT
+DELETE
+GET
+
+
+Level 3
+At level 3, the APIs support HATEOS
+ex/ JSON + self-dcoumenting hyper media
+
+
+Tools 
+Fiddler - inspectign the request/response
+SQL server /MySQL
+Visual stududio Code / Visual Studio 2020 - which contains ASP/.NET
+.Net Web API
+
+---
+
+HTTP request is a message from client to server
+
+---
+
+Controllers & Actions
+
+Controllers are nothing but lass es that inherit from APIController calass
+Controllers has methods called actions
+
+api/prodcuts/1
+
+class Products { M1 (); M2() }
+
+--
+creating routing templates
+a route template is similar to an URI with placeholders
+e.x:
+api/{controller}/{productcategory}/{1}
+defaults: new proudctcategory = "books"
+it gets info from api/products/shoes/2
+
+
+-----------
+11:10 AM 7/11/2023
+
+CORS - Cross Origin Request Sharing
+unless the request comes from same origin, it will be rejected by browser so to avoid that CORS is uinterdues
+
+https://sameple.com:500
+
+Schema - http or https
+domain : sample.com or web.sample.com or sample.net
+port : 500 or 3000
+
+by default, browsers prevent AJAX requests from other origin
+CORS is statndard to relax ( allow ) teh same origin policy
+
+selectively allow cross origin requests and rejecting others
+
+how to enable CORS?
+ - Add config.EnableCORS in webAPIConfig
+ - Add [EnableCors] attribute to the Controller class
+
+---
+Deferred Execution
+LinQ by default follows this. instead of executing the query during declaration rather it executes during iteration
+
+var data = from employee in context.Employees whre employee.level='A1' // query will not execute here
+
+foreach(var emp in data ) // query executes here
+{
+	Console.WriteLine(emp.Name);
+}
+
+you can postpone to get latest data at last momemnt
+
+
+- immediate executio : query executes at the point of time
+
+var val =  (from employee in context.Employees whre employee.level='A1').sum // executes immediately
+
+--
+Caching - Client,Server,proxy caching
+private ( within client browser ) or shared cache ( stored in gateway ) load to the server gets reduced
+
+cache validation
+1. client -> server
+server -> cache - > client
+netxt time 
+
+2. if cache expires but response is same client again need to download to avoid this server sends Etag "123" to cache with 304 response ( no change ) then cache sends 200 to client 
+then clien will not download again, this avoids lot of bandwidth consumption
+
+concurrency 
+if two users try PUT same api then it returns
+412- precondition failed by using ETag type
+
+JSON serialization
+
+
+
+

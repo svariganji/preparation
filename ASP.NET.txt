@@ -1,0 +1,63 @@
+ASP.NET
+https://hclcontent.percipio.com/channels/7f6f4540-1a1a-11e7-aa4b-c7a8e598b690?tab=WATCH
+
+ASP.NET, the server-side web application framework used to produce dynamic web pages.
+
+
+ASP.NET MVC Web Applications: Authorization & Exception Handling
+
+
+-------------
+
+ASP.NET Web API
+What is ASP.NET Web API ?
+
+ASP.NET Web API is a framework for building Web API's i.e HTTP based services on top of the .NET framework.
+ex. : for building RESTful services
+
+Browsers, Mobile App,s Desktop App, IOTs ( it has IPs and can communicate with other devices over internet, security devices, electronic devices )
+
+It will not dictate any architectural styles 
+REST - REpresentational State Transfer
+provides set of constraints that client server should adhere to
+
+REST contraints
+1. Client Server
+2. Stateless - server should not hold any info related to client
+3. Cacheable - let the client know how long client should retain data
+4. Uniform Interface - data entities like, produt,employee,customer
+each prodct is identified as typical URI
+GET POST PUT DELETE
+
+/Employee/
+/Employee/1
+
+5. HATEOS ( Hypermedia as the Engine of appliation state )
+6. Code on Daemand ( optional )
+7. Layered Syse
+
+WCF vs Web API
+WCF - for creating services that are transport/protocol independent. Single service with  multiple end points
+E.x : configure two end points, one for .NET and one for Java client
+
+you have an existing SOAP services you must support ut want to add REST to reach more clients
+
+DisAdv - lot of config is required for creating RESTful services
+
+.NET 3.5 limitation
+
+
+----
+
+HTTP GET PUT POST DELETE
+4 actions can be peformed on a database table row
+CRUD
+C - create a row
+R - Read a row
+U - Update a row
+D - Delete a row
+
+
+
+
+

@@ -1,0 +1,128 @@
+What is C#?
+C# is pronounced "C-Sharp".
+
+It is an object-oriented programming language created by Microsoft that runs on the .NET Framework.
+
+C# has roots from the C family, and the language is close to other popular languages like C++ and Java.
+
+The first version was released in year 2002. The latest version, C# 11, was released in November 2022.
+
+C# is used for:
+
+Mobile applications
+Desktop applications
+Web applications
+Web services
+Web sites
+Games
+VR
+Database applications
+And much, much more!
+
+Why Use C#?
+It is one of the most popular programming language in the world
+It is easy to learn and simple to use
+It has a huge community support
+C# is an object oriented language which gives a clear structure to programs and allows code to be reused, lowering development costs
+As C# is close to C, C++ and Java, it makes it easy for programmers to switch to C# or vice versa
+---
+
+int	4 bytes	Stores whole numbers from -2,147,483,648 to 2,147,483,647
+long	8 bytes	Stores whole numbers from -9,223,372,036,854,775,808 to 9,223,372,036,854,775,807
+float	4 bytes	Stores fractional numbers. Sufficient for storing 6 to 7 decimal digits
+double	8 bytes	Stores fractional numbers. Sufficient for storing 15 decimal digits
+bool	1 bit	Stores true or false values
+char	2 bytes	Stores a single character/letter, surrounded by single quotes
+string	2 bytes per character	Stores a sequence of characters, surrounded by double quotes
+
+---
+Implicit Casting (automatically) - converting a smaller type to a larger type size
+char -> int -> long -> float -> double
+
+Explicit Casting (manually) - converting a larger type to a smaller size type
+double -> float -> long -> int -> char
+----
+String Interpolation
+Another option of string concatenation, is string interpolation, which substitutes values of variables into placeholders in a string. Note that you do not have to worry about spaces, like with concatenation:
+
+---
+C# Code 
+
+string sName ="Suresh Variganji";
+Console.WriteLine(sName);
+Console.WriteLine("Hello " + sName);
+Console.WriteLine($"Hello Again {sName}");
+string sName2="Pragna";
+Console.WriteLine($"My Friends are {sName} and {sName2}");
+Console.WriteLine($"My Friends are {sName} and Lenght {sName.Length}");
+
+
+--
+
+int overFlowVal = int.MaxValue + 10;
+error CS0220: The operation overflows at compile time in checked mode
+
+--
+double a = 1.0
+decimal c = 1.0M;
+
+The letter M was chosen as the most visually distinct letter between the double and decimal keywords.
+
+--
+
+double radius = 2.50;
+double area = Math.PI * radius * radius;
+Console.WriteLine ( $"Area of Circle is {area}");
+
+--
+if else whiel do while
+
+--
+collections 
+Create lists
+
+var names = new List<string> {"suresh","maheswari","pragna","raga",};
+names.Add("Variganji"); // Add value
+names.Sort(); // sort
+foreach( var name in names)
+{
+    Console.WriteLine(name);
+}
+
+Console.WriteLine($"My Name is {names[4]}");
+Console.WriteLine($"Total count {names.Count}");
+Console.WriteLine($"Index of maheswari {names.IndexOf("maheswari")}");
+
+---
+
+
+
+
+
+
+
+Download 
+1. Visual Studio Code
+https://code.visualstudio.com/
+2. .Net sdk 7.0
+https://dotnet.microsoft.com/en-us/download
+
+Soruce Code
+https://github.com/markjprice/cs11dotnet7
+
+git download
+https://git-scm.com/download/win
+
+
+C+ online Tools 
+https://vscode.dev/
+https://www.w3schools.com/cs/cs_compiler.php
+
+https://www.youtube.com/@dotnet
+
+
+Code 
+https://github.com/markjprice/cs11dotnet7/blob/main/book-links.md
+
+https://learn.microsoft.com/en-us/dotnet/core/tutorials/
+
