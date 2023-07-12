@@ -60,4 +60,16 @@ C:\Users\svariganji>notepad .gitconfig
 git commit 
 
 // below file is at C:\Suresh\notes\.git
-COMMIT_EDITMSG
+notepad C:\Users\svariganji\COMMIT_EDITMSG
+
+// list files
+C:\Suresh\notes> git ls-files
+
+
+echo "# preparation" >> README.md
+git init
+git add README.md
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/svariganji/preparation.git
+git push -u origin main
