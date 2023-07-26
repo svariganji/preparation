@@ -141,7 +141,7 @@ push changes to remote
 create new branch
 > git branch feature
 >git commit "add new chages"
-ge main branch
+get main branch
 > git checkout main
 > git commit
 merge branch chanfes to main so that ohers can viwe it
@@ -150,6 +150,18 @@ merge branch chanfes to main so that ohers can viwe it
 > git checkout C8
 > git checkout main
 
+https://github.com/svariganji/preparation.git\
+
+dowload to local copy
+>git clone https://github.com/svariganji/preparation.git
+get latest copy of other checked in code
+>git pull
+
+list all branches
+>git branch
+
+Switch to new branch 'test1'
+>git checkout test1
 
 
 
