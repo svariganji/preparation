@@ -1,0 +1,106 @@
+C17 (2018)
+The ISO C standard was updated again in 2018, adding new features such as improved support for multithreading and improved memory safety. This version of the standard is often referred to as "C17."
+
+
+Versions of C
+https://www.tutorialsfreak.com/c-programming-tutorial/c-programming-history
+
+
+6. Why is C still popular today?
+Despite its age, C continues to be popular due to its efficiency, versatility, and the vast body of existing code and libraries written in C.
+
+
+https://www.tutorialsfreak.com/c-programming-tutorial/c-language-features
+
+1. Low-level Access to Memory
+C provides direct access to the computer's memory, which makes it possible to write system-level software such as operating systems, device drivers, and embedded systems.
+
+2. Portability
+Portability refers to the ability of a C program to run on different hardware platforms and operating systems with little or no modification. 
+
+3. Modularity
+Modularity in C means the ability to write programs as a collection of separate, self-contained units or modules, each of which performs a specific task. 
+
+4. Rich Library of Functions
+C programming comes with a large collection of built-in functions and libraries that are available
+
+5. Pointers
+Pointers are a fundamental feature of the C programming language and play a critical role in how C programs manipulate data and memory. 
+
+Allocate memory in a dynamic manner: 
+Data Structures:
+Function Parameters
+Dynamic Arrays
+
+6. Structured Programming
+Structured programming is a paradigm that emphasizes the use of well-defined, modular structures to organize code.
+
+The goal of structured programming is to write code that is easy to understand, maintain, and modify, by breaking down complex tasks into smaller, self-contained units.
+
+7. Ability to Implement Object-oriented Concepts
+C is a procedural programming language and does not have built-in support for object-oriented programming (OOP) features such as classes, objects, inheritance, and polymorphism. 
+
+However, there are a number of key features in C language that can be used to implement object-oriented concepts, such as structures, pointers, and function pointers.
+
+For example, C structures can be used to define custom data types and encapsulate related data and functions into a single unit. Pointers can be used to allocate memory dynamically for objects and pass objects as arguments to functions. Function pointers can be used to implement methods and allow objects to behave differently based on their type.
+
+
+8. Efficiency
+The performance of a C program is largely determined by its efficiency, which depends on factors such as the algorithms used, the data structures used, and the overall design of the program. 
+
+However, C has several features that can contribute to its speed as a programming language:
+
+Low-level access to memory
+
+Compiler optimization
+
+Efficient data structures
+
+Dynamic memory allocation
+
+System-level programming
+
+9. Dynamic Memory Allocation
+Dynamic memory allocation means the ability to allocate memory dynamically at runtime, as opposed to having a fixed amount of memory pre-allocated at compile time. 
+
+
+10. Compatibility With C++ Language
+The ability of C code to be used in a C++ program. Moreover, the ability of C++ code can be used in a C program. This compatibility is largely due to the fact that C++ is an extension of C, and includes many of the features and syntax of C, as well as additional features for object-oriented programming.
+
+
+Migrating from C to C++
+If a project was originally written in C, it can be gradually migrated to C++ by first making the C code C++ compatible and then adding additional object-oriented features as needed.
+
+Interoperability between C and C++
+C++ programs can call C functions and use C libraries, and C programs can call C++ functions and use C++ libraries. This allows for interoperability between the two languages and can be useful for mixing legacy C code with new C++ code.
+
+Reusing C code in C++ projects
+C++ projects can reuse existing C libraries and functions, saving time and resources compared to rewriting existing C code in C++.
+
+----
+
+Additional Features of C Programming Language
+Easy to write compilers and interpreters. Many compilers like Kernels and JVMs are written in C.
+
+
+--
+
+Types of Operators in C
+Arithmetic Operators
+
+Relational Operators
+
+Logical Operators
+
+Bitwise Operators
+
+Assignment Operators
+
+Misc Operator
+-sizeof Operator
+Comma Operator
+Conditional Operator
+Cast Operator 
+dot (.) and arrow (->) Operators
+&,* Operator
+ 

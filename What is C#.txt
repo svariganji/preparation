@@ -126,3 +126,13 @@ https://github.com/markjprice/cs11dotnet7/blob/main/book-links.md
 
 https://learn.microsoft.com/en-us/dotnet/core/tutorials/
 
+Collection Classes :
+Stack
+Queue
+List<>
+ArrayList
+Dictionary
+DictionaryEntry
+Hashtable
+SoretedList
+

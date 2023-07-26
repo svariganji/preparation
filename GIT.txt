@@ -46,7 +46,6 @@ Local - the current repository
 
 Configure git
 C:\Users\svariganji>git config --global user.name "Suresh Variganji"
-
 git config --global user.email "suresh.variganji@gmail.com"
 
 git config --global core.editor "notepad --wait"
@@ -68,8 +67,91 @@ C:\Suresh\notes> git ls-files
 
 echo "# preparation" >> README.md
 git init
-git add README.md
+git add .
 git commit -m "first commit"
 git branch -M main
 git remote add origin https://github.com/svariganji/preparation.git
 git push -u origin main
+
+---
+
+//create new branch
+git branch dev
+
+//switch to new branch
+>git checkout dev
+
+git checkout -b 
+
+
+-----
+PUSH code to Azure DevOPS
+
+git init
+git add .
+git commit -m "first commit"
+git remote add origin https://variganjisuresh@dev.azure.com/variganjisuresh/HelloWebApp/_git/HelloWebApp
+git push -u origin --all
+
+Enter user name variganji.suresh@gmail.com
+enter passcode sent your mail id
+
+------
+https://www.youtube.com/watch?v=apGV9Kg7ics
+
+gitscm.com - download git command line tool
+
+to init maintain history of changes
+> git init
+tracks the changes
+> git status
+save  chanes in staging area 
+> git add .
+> git add filname.txt
+> git status
+
+> git commit -m "initial coomit" 
+
+remove from staging area
+> git restore --staged filname.txt
+list all changes mades
+> git log
+restore to previous state
+> gi reset hash_id got from above log
+> vi file.txt
+> vi file.txt
+> git add . 
+> git status
+changes made locally will go off and ets fresh server copy, when you wanyt we can get bavck
+> git stash
+> git log
+
+get old changes
+> git stash pop
+
+remove old changes
+> git stash clean
+
+attach url
+> git remote add origin https://github.com/svariganji/preparation.git
+list all renote urls
+> git remote -v
+push changes to remote
+> git push origin master
+create new branch
+> git branch feature
+>git commit "add new chages"
+ge main branch
+> git checkout main
+> git commit
+merge branch chanfes to main so that ohers can viwe it
+>git merge feature
+> git commit
+> git checkout C8
+> git checkout main
+
+
+
+
+
+

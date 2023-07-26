@@ -1,0 +1,103 @@
+Jenkins
+https://www.youtube.com/watch?v=FX322RVNGj4
+
+Popular CI tools-
+Bamboo = specifically runs parallel builds
+Apache Gump = for Java proj
+Jenkins =  central tool ,
+Buildbot automate build,test,release. written python
+Travis CI - for github projs
+
+Among them Jenkins is popular Continuous Integration tool
+
+DevOPS team is a bridge between Developer and Operations tam
+
+What i DevOPS ( Development team + Operations team )
+Development team will submit the application to the operations team for implementation ( Development + Testing )
+Operations team will monitor the application and provide relevant feedback back to developers ( Operations + Infrastructure )
+
+Developer
+Plan
+Code
+1. He has plan and writes a code and checkins using version control tool git  ( distributed version control software)
+Build
+2. Build using gradle or maven tool
+Testing
+3. Test using  tools like Selenium and JUnit
+
+Operations
+Integrate
+Jenkins - Once Testing is complete, new features are integrated automatically to the already existing codebase
+Deploy
+4. Deploy using tools like bmc, XedbiaLabs 
+Application is packaged after relase and deployed from development server to produdction server
+
+Operate
+5. Operate using Ansible,Chef, puppet,Docker - Once the software is deployed, operations team perform activites such as configuring servers and provisioning them with the required resources
+
+Monitoring
+6. Monitor using Nagios - Monitor the entire environment - Monitoring allows IT org to identify specific issue of specific releases and understand the impact on end-users
+
+7. Feedback will be given to Developer and again goes to plan phase
+
+Integration phase is a bridge between Developer and Operations where Jenkins is used
+
+
+DevOPs Tools:-
+Plan & Code - subversion,IntelliJIDEA, git
+Build - Gradle, Maven
+Test - Selenium, JUnit,TestNG
+Integrrate - Jenkins, Bamboo
+Deploy & Operate- puppet, dcoker,CHEF
+Monitor - splunk,Nagios
+
+
+JenKins - Continuous integration tool
+
+What is Jenkins
+Jenkins is a Continuous Integration tool that allows continuous development,test and deployment of newly created codes
+
+When a piece of code is checked in automatically a new build will be triggered and package will b made
+
+CloudBees - Enterprise Jenkins platform
+
+
+C:\ProgramData\Jenkins\.jenkins\secrets\initialAdminPassword
+
+JAVA_HOME
+JRE_HOME
+
+Jenkins used vast no of plugins to do the job
+For dotnet code etc., we need MS Build plugin in Jenkins to do it
+for AWS we need AWS plugin
+Java and Maven, GItHub it has its own plugins for Jenkins
+SonarQube - static Code Analyzer
+
+--
+
+maven is a java based build tool
+download maven and set env path as %M2_PATH%
+download tomcat server
+and configure server.xml and change port to other than 8080 as jenkins runs on 8080
+got to tomcat-users.xml and add <user username="deployer" password="deployer roles="mager 
+
+-- createas a war file
+creates ,build and tests it
+mvn package 
+
+-- deploy above war file to tomcat server
+search for plugin in Jenkins "Deploy to container"
+
+JNLP
+
+..
+install "Delivery pipeline" plugin to see holistic view of how more than one project and executed one after other
+
+
+------
+
+GIT Lab CICD 
+
+install openssh on ubuntu linux server
+>sudo apt-get install openssh-sever
+> sudo apt install postfix -y

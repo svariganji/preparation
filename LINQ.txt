@@ -1,0 +1,27 @@
+LINQ
+LINQ stands for Language Integrated Query.LINQ enables us to query any types of data store ( SQL server,XML documents,Objects in memory etc).
+
+Why should we use LINQ ?
+Dot Net application -> ADO.NET SQL ( Databases) , XPATH XSLT (xml documents) , Arrays Generics ( In Memory Objects )
+
+LINQ enables us to work with different data sources using similar coding styles
+
+What are LINQ Extensions
+Extension methods enale you to add methods to existing types without creating new derived type,recompiling or ohterwise modifying the origin type
+
+string mystring = "suresh"
+string result = mystring.ChangeFirstLetterCase();
+
+though string doesnt have ChangeFirstLetterCase() function, still it supports by writing a help[er calss 
+and static with this as first parameter
+
+
+Extension methods are special kind of static mehtod but they are called as if they were instance on the extended type.
+
+For client code written in C# and VB there is not difference between calling an extension method and the medthods that are defined in a type
+
+LINQ extension methods are difned in Enumberable class , the syntas will be as shown below.
+
+        	
+
+LINQ and extensions methods has close relation but both are not same
