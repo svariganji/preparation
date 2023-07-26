@@ -166,7 +166,8 @@ Switch to new branch 'test1'
 make change to files and commit to new branch
 >git push origin test1
 
-
+Switch to new branch 'test1'
+>git checkout master
 
 
 
